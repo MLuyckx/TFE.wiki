@@ -1,1 +1,1 @@
-TODO
+![Schéma BDD](https://user-images.githubusercontent.com/77734857/130355872-bb2151db-3f6d-4a0c-a16b-e4c622cba096.png)
