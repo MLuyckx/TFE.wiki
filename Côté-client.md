@@ -51,7 +51,7 @@ Cette fonction permet d'afficher correctement les droits des utilisateurs. Sur l
 Ce composant se retrouve sur chacune des pages du site, et permet d'avoir des informations/ des actions disponibles à n'importe quel moment de la navigation.
 ### HTML
 Le HTML de cette page est très simple. Il est composé de deux images (les "stripes" des pompiers), pour lesquelles, si l'utilisateur clique dessus, celui-ci est amené à la page d'accueil, ainsi que du titre du site web (ZSBW - Drone).
-###TypeScript
+### TypeScript
 Ce composant ne possède aucune fonction dans ce TypeScript.
 
 ## Home
