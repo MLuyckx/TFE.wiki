@@ -18,4 +18,10 @@ Cette fonction prenant en paramètre l'heure exacte à un moment T en format "hh
 Cette fonction prend en paramètres le temps de vol du drone en secondes, et retourne le temps de vol du drone en format "XXmXXs".
 - changeHeightFormat()  
 Cette fonction permet de passer du pied au mètre (ft -> m, 1ft = 0,3048m)
-
+- drawClosestPoint()  
+Cette fonction permet de dessiner sur la carte un point rouge indiquant à quel point du traçé les données de vol affichées correspondent.
+- drawAircraftGps()  
+Cette fonction permet de dessiner sur la carte le tracé du drone sur base des informations contenues dans "dataJson" (mis à jour avec "ngOnChanges()").
+Pour ce faire, après avoir récupéré les coordonnées du point au temps T et au temps T+1, le programme n'a plus qu'à tracer une droite entre ces 2 points, jusqu'à ce qu'il n'y ait plus de points dans "dataJson". Le segment ainsi dessiné s'affiche sur la carte en format "featureLine", auquel on donne comme propriété les différentes données de vol.
+- ngOnChange()  
+Cette fonction se met à jour dès que le composant se met à jour, ou quand il est initialisé pour la première fois. C'est donc là que sont récupérées les données de vol en base de données, celle-ci étant stockées dans la variable "dataJson".
